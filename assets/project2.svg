@@ -1,0 +1,14 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="desc4">
+  <title id="desc4">Task Management App Placeholder</title>
+  <rect width="100%" height="100%" fill="#dcfce7"/>
+  <rect x="50" y="50" width="500" height="300" fill="#ffffff" rx="8" stroke="#86efac" stroke-width="2"/>
+  <rect x="70" y="70" width="460" height="40" fill="#22c55e" rx="4"/>
+  <rect x="90" y="130" width="140" height="180" fill="#f3f4f6" rx="4"/>
+  <rect x="250" y="130" width="140" height="180" fill="#f3f4f6" rx="4"/>
+  <rect x="410" y="130" width="100" height="180" fill="#f3f4f6" rx="4"/>
+  <rect x="100" y="150" width="120" height="20" fill="#10b981" rx="10"/>
+  <rect x="100" y="180" width="120" height="20" fill="#fbbf24" rx="10"/>
+  <rect x="100" y="210" width="120" height="20" fill="#ef4444" rx="10"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="#16a34a" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Task Management</text>
+  <text x="50%" y="90%" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="12">Vue.js • Firebase • Vuetify</text>
+</svg>
